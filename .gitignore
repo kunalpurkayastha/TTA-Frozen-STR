@@ -1,0 +1,7 @@
+# local symlinks into ../diagnose-then-adapt (and any real dirs)
+/data
+/weights
+results/
+__pycache__/
+*.pyc
+.DS_Store
